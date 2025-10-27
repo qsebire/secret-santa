@@ -1,0 +1,9 @@
+{
+    "name": "@secret-santa/shared",
+    "version": "1.0.0",
+    "main": "index.ts",
+    "private": true,
+    "dependencies": {
+        "zod": "^4.1.12"
+    }
+}
